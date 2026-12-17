@@ -1,0 +1,6 @@
+{
+  "appId": "com.eventos.invitacionesqr",
+  "appName": "Invitaciones QR",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
